@@ -1,0 +1,19 @@
+{
+  "app": "FormatGuard",
+  "suite": "GuardShelf",
+  "latest_version": "1.0.0",
+  "published_at": "2026-12-13",
+  "website_url": "https://zhenxing-zhang.github.io/",
+  "download_url": "https://zhenxing-zhang.github.io/#download",
+  "release_url": "https://github.com/zhenxing-Zhang/FormatGuard/releases/latest",
+  "notes_zh": [
+    "格审 FormatGuard v1.0.0 正式发布（格盾工具架 GuardShelf 旗舰 #01 · 双架构 17 模块原生 C 加固版）",
+    "100% 纯离线本地运行，直接精准修改 OOXML XML 格式节点，零 AI 幻觉、原稿绝对只读",
+    "内置纯手动「检查新版本」按钮（平时 0 后台联网）、内嵌真实 Word / WPS 实时修订与全栈公式识别"
+  ],
+  "notes_en": [
+    "FormatGuard v1.0.0 official release (GuardShelf Flagship #01 · dual-arch 17-module native C hardened builds)",
+    "100% pure-offline local OOXML engine with zero AI hallucinations and strictly read-only originals",
+    "Includes strictly opt-in manual Check for Updates, live embedded Word / WPS Track Changes, and full-stack equation auditing"
+  ]
+}
