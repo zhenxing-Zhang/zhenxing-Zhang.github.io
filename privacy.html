@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 Privacy Policy — 格盾工具架 GuardShelf &amp; 格审 FormatGuard</title>
+  <meta name="description" content="格审 FormatGuard 与 格盾工具架 GuardShelf 隐私政策：核心文档审查与修复 100% 纯离线本地运行，零文档上传，零后台追踪。" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f7faf9;
+      --ink: #0f172a;
+      --ink-2: #334155;
+      --ink-3: #64748b;
+      --border: #e2e8f0;
+      --brand: #0d9468;
+      --brand-hover: #0a7a55;
+      --brand-soft: #e6f6ef;
+      --maxw: 860px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg-soft);
+      line-height: 1.75;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { color: var(--brand-hover); text-decoration: underline; }
+    .site-header {
+      background: rgba(255, 255, 255, 0.95);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .header-inner {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .brand-link:hover { text-decoration: none; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--ink-3);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--brand);
+      color: #fff;
+    }
+    main {
+      max-width: var(--maxw);
+      margin: 34px auto 56px;
+      padding: 0 24px;
+    }
+    .doc-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 40px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+    .pill {
+      display: inline-block;
+      background: var(--brand-soft);
+      color: var(--brand-hover);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.3;
+    }
+    .meta {
+      color: var(--ink-3);
+      font-size: 13.5px;
+      margin: 0 0 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 18px;
+      color: var(--ink);
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--ink-2);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    .callout {
+      background: #f3faf7;
+      border-left: 4px solid var(--brand);
+      padding: 14px 18px;
+      border-radius: 0 10px 10px 0;
+      margin: 18px 0;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+    .back-row {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 14px;
+    }
+    @media (max-width: 640px) {
+      .doc-card { padding: 24px 20px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <svg width="26" height="26" viewBox="0 0 36 36" aria-hidden="true">
+          <path d="M18 3L5 8.5V17.5C5 25.4 10.6 31.6 18 33.5C25.4 31.6 31 25.4 31 17.5V8.5L18 3Z" fill="#0d9468"/>
+          <text x="18" y="23.2" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="15">G</text>
+        </svg>
+        <span data-i18n="brand">格盾工具架 GuardShelf</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="zh">中文</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="doc-card" id="content-zh">
+      <span class="pill">隐私政策 · PRIVACY POLICY</span>
+      <h1>格审 FormatGuard 与 格盾工具架 GuardShelf 隐私政策</h1>
+      <p class="meta">生效日期：2026-12-14 ｜ 适用范围：格审 FormatGuard（含 Microsoft Store 商店版与 Windows 便携版）及格盾工具架官方静态网站</p>
+
+      <div class="callout">
+        <strong>核心承诺：</strong>格审 FormatGuard 是一款 <strong>100% 纯离线本地运行</strong> 的桌面文档格式审查与修订工具。我们<strong>不收集、不上传、不存储、不出售</strong>您的任何文档内容、文件名或个人身份数据，且平时运行<strong>零后台网络请求</strong>。
+      </div>
+
+      <h2>1. 文档处理与本地离线原则</h2>
+      <ul>
+        <li>您打开、审查、实时联动 Word / WPS 修订或导出的所有 <code>.docx</code>、<code>.doc</code>、<code>.wps</code> 文档与模板文件，均仅在您自己的本地计算机内存与磁盘中处理；</li>
+        <li>程序采用本地确定性规则引擎直接处理 OOXML XML 或调用您本机已安装的 Microsoft Word / WPS 官方接口，<strong>绝不向任何云端服务器或外部 AI 接口上传文档正文、表格、公式或图片</strong>；</li>
+        <li>程序严格以只读方式读取您的原始报告，所有修订与交付文件仅写入您指定或确认的本地路径。</li>
+      </ul>
+
+      <h2>2. 本机偏好设置存储</h2>
+      <ul>
+        <li>您的界面语言、配色主题及自定义保存的模板规则卡仅保存在您本机用户目录 <code>%LOCALAPPDATA%\FormatGuard\</code> 下，不会上传或同步至任何外部服务器；</li>
+        <li>卸载软件或手动删除该目录即可彻底清除本机保存的全部设置。</li>
+      </ul>
+
+      <h2>3. 严格由用户手动触发的可选网络功能</h2>
+      <p>在您未主动点击以下按钮前，软件不会发起任何联网请求：</p>
+      <ul>
+        <li><strong>手动「检查新版本」（可选）</strong>：仅当您在「关于/反馈」弹窗中主动点击「检查新版本」时，程序才会向官方静态清单 <code>https://zhenxing-zhang.github.io/formatguard/version.json</code>（或 GitHub Releases 公开接口）发起一次纯只读 HTTPS 请求，以核对是否有新版本。该请求<strong>不上传任何文档、用户名、设备序列号或使用统计</strong>。</li>
+        <li><strong>手动「一键发送意见反馈」（可选）</strong>：仅当您在「关于/反馈」弹窗中主动填写意见并点击「一键发送至开发者邮箱」时，程序才会通过加密 HTTPS 通道（Web3Forms）将您手写的反馈文字、可选联系方式以及弹窗中明确向您展示的脱敏环境摘要（软件版本号、Windows 架构、Office 检测状态、无路径无正文）投递给开发者，仅用于排查问题和改进软件。离线电脑可随时改用本地「复制内容」或「导出 .txt」。</li>
+      </ul>
+
+      <h2>4. 零追踪、零广告与零第三方统计</h2>
+      <ul>
+        <li>软件本体与本官方静态网站均<strong>不包含任何广告 SDK、行为埋点、第三方统计脚本或追踪 Cookie</strong>；</li>
+        <li>除您主动发送的反馈邮件由邮件中转服务投递至开发者邮箱外，我们不向任何第三方共享数据。</li>
+      </ul>
+
+      <h2>5. 您的权利与联系方式</h2>
+      <p>如果您曾通过反馈功能发送过联系方式或反馈内容，并希望删除相关邮件记录，或对本隐私政策有任何疑问，请通过官方问题反馈页联系我们：</p>
+      <ul>
+        <li>GitHub 官方反馈通道：<a href="https://github.com/zhenxing-Zhang/FormatGuard/issues" target="_blank" rel="noopener">https://github.com/zhenxing-Zhang/FormatGuard/issues</a></li>
+        <li>官方主页：<a href="https://zhenxing-zhang.github.io/">https://zhenxing-zhang.github.io/</a></li>
+      </ul>
+
+      <div class="back-row">
+        <a href="index.html">← 返回 格盾工具架 GuardShelf 官网首页</a>
+        <span>格盾工具架 GuardShelf</span>
+      </div>
+    </article>
+
+    <article class="doc-card" id="content-en" style="display:none;">
+      <span class="pill">PRIVACY POLICY</span>
+      <h1>Privacy Policy — FormatGuard &amp; GuardShelf</h1>
+      <p class="meta">Effective Date: December 14, 2026 ｜ Scope: FormatGuard (Microsoft Store &amp; Portable Windows Editions) and the GuardShelf Static Website</p>
+
+      <div class="callout">
+        <strong>Core Commitment:</strong> FormatGuard is a <strong>100% pure-offline, local-only</strong> desktop document format auditing and Track-Changes workbench. We do <strong>not collect, upload, store, or sell</strong> your documents, file names, file paths, or personal data, and the application generates <strong>zero background network traffic</strong> during normal use.
+      </div>
+
+      <h2>1. 100% Local Offline Document Processing</h2>
+      <ul>
+        <li>All <code>.docx</code>, <code>.doc</code>, and <code>.wps</code> documents and templates opened, audited, live-synced with local Microsoft Word / WPS, or exported are processed exclusively in local memory and storage on your own Windows device.</li>
+        <li>FormatGuard runs a deterministic local OOXML engine and standard local Office COM automation. <strong>No document prose, tables, equations, images, or file paths are ever transmitted to cloud servers or external AI services.</strong></li>
+        <li>Original source documents are opened strictly read-only; output files are written only to local locations you choose or confirm.</li>
+      </ul>
+
+      <h2>2. Local Settings &amp; Preferences Storage</h2>
+      <ul>
+        <li>Your language selection, visual theme, and saved custom template rules are stored strictly locally in <code>%LOCALAPPDATA%\FormatGuard\</code> and are never synced to external servers.</li>
+        <li>Uninstalling the application or removing that folder deletes all locally stored preferences.</li>
+      </ul>
+
+      <h2>3. Strictly Opt-In Manual Network Actions</h2>
+      <p>FormatGuard makes zero outbound network connections unless you explicitly trigger one of the two optional actions below:</p>
+      <ul>
+        <li><strong>Manual "Check for Updates" (Optional)</strong>: Only when you click <em>Check for Updates</em> inside <em>About / Feedback</em> does the app make a single read-only HTTPS GET request to <code>https://zhenxing-zhang.github.io/formatguard/version.json</code> (with GitHub Releases API fallback) to compare release version numbers. No documents, usernames, hardware identifiers, or usage telemetry are transmitted.</li>
+        <li><strong>Manual "Send to Developer Email" Feedback (Optional)</strong>: Only when you explicitly type feedback and click <em>Send to Developer Email</em> does the app transmit your typed message, optional contact handle, and the visible sanitized environment summary (app version, Windows architecture, Office availability — strictly zero file paths and zero document text) via HTTPS (Web3Forms) to the developer solely for troubleshooting and product improvement. Offline users can use local <em>Copy</em> or <em>Export .txt</em> instead.</li>
+      </ul>
+
+      <h2>4. Zero Telemetry, Zero Ads &amp; Zero Cookies</h2>
+      <ul>
+        <li>Neither FormatGuard nor the GuardShelf static website embeds advertising SDKs, analytics trackers, telemetry beacons, or tracking cookies.</li>
+        <li>We never sell or share user data with third parties.</li>
+      </ul>
+
+      <h2>5. Contact &amp; Data Deletion Requests</h2>
+      <p>If you previously submitted an optional feedback message and wish to request deletion of that message, or if you have questions regarding this Privacy Policy, please reach out via:</p>
+      <ul>
+        <li>Official Issue Tracker: <a href="https://github.com/zhenxing-Zhang/FormatGuard/issues" target="_blank" rel="noopener">https://github.com/zhenxing-Zhang/FormatGuard/issues</a></li>
+        <li>Official Website: <a href="https://zhenxing-zhang.github.io/">https://zhenxing-zhang.github.io/</a></li>
+      </ul>
+
+      <div class="back-row">
+        <a href="index.html">← Back to GuardShelf Official Home</a>
+        <span>GuardShelf</span>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      function setLang(lang) {
+        const isEn = lang === "en";
+        document.documentElement.lang = isEn ? "en" : "zh-CN";
+        document.getElementById("content-zh").style.display = isEn ? "none" : "";
+        document.getElementById("content-en").style.display = isEn ? "" : "none";
+        document.querySelectorAll(".lang-btn").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-lang") === (isEn ? "en" : "zh"));
+        });
+        try { localStorage.setItem("guardshelf_lang", isEn ? "en" : "zh"); } catch (e) {}
+      }
+      document.querySelectorAll(".lang-btn").forEach(function (b) {
+        b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+      });
+      let init = "zh";
+      try {
+        const saved = localStorage.getItem("guardshelf_lang");
+        if (saved === "zh" || saved === "en") init = saved;
+        else init = (navigator.language || "zh").toLowerCase().startsWith("zh") ? "zh" : "en";
+      } catch (e) {}
+      setLang(init);
+    })();
+  </script>
+</body>
+</html>
