@@ -720,6 +720,102 @@
     .footer-links a { color: var(--ink-2); }
     .footer-links a:hover { color: var(--brand); }
 
+    /* GitHub Live Stats & Post-Download Star Toast */
+    .gh-star-count {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 12px;
+      font-weight: 700;
+      margin-left: 2px;
+    }
+    .hero-gh-stats {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-2);
+      margin-left: 8px;
+      vertical-align: middle;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .hero-gh-stats:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+    .star-toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 90;
+      width: min(390px, calc(100vw - 32px));
+      background: #fff;
+      border: 1px solid var(--brand);
+      border-left: 4px solid var(--brand);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(18px);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.22s ease, opacity 0.22s ease;
+    }
+    .star-toast.open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .star-toast-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .star-toast-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .star-toast-close {
+      border: 0;
+      background: transparent;
+      color: var(--ink-3);
+      font-size: 16px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 5px;
+      border-radius: 6px;
+    }
+    .star-toast-close:hover {
+      background: var(--bg-soft);
+      color: var(--ink);
+    }
+    .star-toast-body {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      color: var(--ink-2);
+      line-height: 1.55;
+    }
+    .star-toast-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .star-toast-actions .btn {
+      padding: 8px 14px;
+      font-size: 13px;
+    }
+
     /* Lightbox */
     .lightbox {
       position: fixed;
@@ -784,7 +880,8 @@
           <button type="button" class="lang-btn" data-lang="en">EN</button>
         </div>
         <a class="btn-gh" href="https://github.com/zhenxing-Zhang/FormatGuard" target="_blank" rel="noopener">
-          <span>GitHub ↗</span>
+          <span data-i18n="btn_gh_star">⭐ GitHub 点星</span>
+          <span class="gh-star-count" id="gh-header-stars" style="display:none;"></span>
         </a>
       </div>
     </div>
@@ -795,9 +892,12 @@
     <section class="hero" id="formatguard">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">
-            <span class="eyebrow-dot"></span>
-            <span data-i18n="hero_eyebrow">格盾工具架 GuardShelf · 旗舰 #01 · v1.0.0 正式版</span>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:18px;">
+            <div class="eyebrow" style="margin-bottom:0;">
+              <span class="eyebrow-dot"></span>
+              <span data-i18n="hero_eyebrow">格盾工具架 GuardShelf · 旗舰 #01 · v1.0.0 正式版</span>
+            </div>
+            <a id="hero-gh-stats" class="hero-gh-stats" style="display:none;margin-left:0;" href="https://github.com/zhenxing-Zhang/FormatGuard" target="_blank" rel="noopener"></a>
           </div>
 
           <div class="hero-app-row">
@@ -1098,6 +1198,21 @@
     </div>
   </footer>
 
+  <!-- Post-Download Gentle Star Prompt -->
+  <div class="star-toast" id="star-toast" role="status" aria-live="polite">
+    <div class="star-toast-head">
+      <span class="star-toast-title" data-i18n="toast_title">🎉 下载已开始！</span>
+      <button type="button" class="star-toast-close" id="star-toast-close" aria-label="Close">✕</button>
+    </div>
+    <p class="star-toast-body" data-i18n="toast_body">
+      格审 100% 免费且纯离线运行。如果它帮您省下了宝贵的排版时间，欢迎到 GitHub 点一颗 <strong>⭐ Star</strong> 支持我们持续迭代！
+    </p>
+    <div class="star-toast-actions">
+      <a class="btn btn-primary" href="https://github.com/zhenxing-Zhang/FormatGuard" target="_blank" rel="noopener" data-i18n="toast_cta">⭐ 前往 GitHub 点星 ↗</a>
+      <button type="button" class="btn btn-secondary" id="star-toast-later" data-i18n="toast_later">稍后再说</button>
+    </div>
+  </div>
+
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <img id="lightbox-img" src="" alt="Preview" />
@@ -1114,6 +1229,11 @@
           nav_shots: "实机界面",
           nav_dl: "下载校验",
           nav_suite: "产品系列",
+          btn_gh_star: "⭐ GitHub 点星",
+          toast_title: "🎉 下载已开始！",
+          toast_body: "格审 100% 免费且纯离线运行。如果它帮您省下了宝贵的排版时间，欢迎到 GitHub 点一颗 <strong>⭐ Star</strong> 支持我们持续迭代！",
+          toast_cta: "⭐ 前往 GitHub 点星 ↗",
+          toast_later: "稍后再说",
           hero_eyebrow: "格盾工具架 GuardShelf · 旗舰 #01 · v1.0.0 正式版",
           hero_title: "格审 FormatGuard",
           hero_tagline: "100% 纯离线 Word / WPS 格式审查与实时修订工作台",
@@ -1219,6 +1339,11 @@
           nav_shots: "Screenshots",
           nav_dl: "Download",
           nav_suite: "Suite",
+          btn_gh_star: "⭐ Star on GitHub",
+          toast_title: "🎉 Download started!",
+          toast_body: "FormatGuard is 100% free &amp; pure-offline. If it saves you formatting time, please drop a <strong>⭐ Star</strong> on GitHub to support future updates!",
+          toast_cta: "⭐ Star on GitHub ↗",
+          toast_later: "Maybe later",
           hero_eyebrow: "GuardShelf Suite · Flagship #01 · v1.0.0 Official Release",
           hero_title: "FormatGuard",
           hero_tagline: "100% Pure-Offline Word / WPS Format Auditor & Live Track-Changes Workbench",
@@ -1402,8 +1527,94 @@
         });
 
         renderShot();
+        renderGitHubStats();
         try { localStorage.setItem("guardshelf_lang", currentLang); } catch (e) {}
       }
+
+      let ghStatsData = null;
+
+      function renderGitHubStats() {
+        if (!ghStatsData) return;
+        const headerBadge = document.getElementById("gh-header-stars");
+        if (headerBadge && typeof ghStatsData.stars === "number") {
+          headerBadge.textContent = String(ghStatsData.stars);
+          headerBadge.style.display = "inline-flex";
+        }
+        const heroStats = document.getElementById("hero-gh-stats");
+        if (heroStats && typeof ghStatsData.stars === "number") {
+          const dl = typeof ghStatsData.downloads === "number" ? ghStatsData.downloads : 0;
+          if (currentLang === "en") {
+            heroStats.textContent = dl > 0
+              ? ("⭐ " + ghStatsData.stars + " Stars · ⬇ " + dl + " Downloads")
+              : ("⭐ " + ghStatsData.stars + " GitHub Stars");
+          } else {
+            heroStats.textContent = dl > 0
+              ? ("⭐ GitHub 标星 " + ghStatsData.stars + " · ⬇ 累计下载 " + dl)
+              : ("⭐ GitHub 标星 " + ghStatsData.stars);
+          }
+          heroStats.style.display = "inline-flex";
+        }
+      }
+
+      function syncGitHubStats() {
+        const cacheKey = "guardshelf_gh_stats_v1";
+        try {
+          const raw = sessionStorage.getItem(cacheKey);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && parsed.ts && (Date.now() - parsed.ts) < 600000) {
+              ghStatsData = parsed;
+              renderGitHubStats();
+              return;
+            }
+          }
+        } catch (e) {}
+
+        if (typeof fetch !== "function") return;
+        Promise.all([
+          fetch("https://api.github.com/repos/zhenxing-Zhang/FormatGuard", { headers: { Accept: "application/vnd.github+json" } })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .catch(function () { return null; }),
+          fetch("https://api.github.com/repos/zhenxing-Zhang/FormatGuard/releases?per_page=10", { headers: { Accept: "application/vnd.github+json" } })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .catch(function () { return null; })
+        ]).then(function (results) {
+          const repo = results[0];
+          const rels = results[1];
+          if (!repo || typeof repo.stargazers_count !== "number") return;
+          let totalDl = 0;
+          if (Array.isArray(rels)) {
+            rels.forEach(function (rel) {
+              (rel.assets || []).forEach(function (a) {
+                if (a && typeof a.download_count === "number" && /\.zip$/i.test(a.name || "")) {
+                  totalDl += a.download_count;
+                }
+              });
+            });
+          }
+          ghStatsData = { stars: repo.stargazers_count, downloads: totalDl, ts: Date.now() };
+          try { sessionStorage.setItem(cacheKey, JSON.stringify(ghStatsData)); } catch (e) {}
+          renderGitHubStats();
+        }).catch(function () {});
+      }
+
+      const starToast = document.getElementById("star-toast");
+      function openStarToast() {
+        if (!starToast) return;
+        starToast.classList.add("open");
+      }
+      function closeStarToast() {
+        if (!starToast) return;
+        starToast.classList.remove("open");
+      }
+      ["btn-hero-x64", "btn-hero-x86", "btn-dl-x64", "btn-dl-x86"].forEach(function (id) {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener("click", openStarToast);
+      });
+      const closeBtn = document.getElementById("star-toast-close");
+      const laterBtn = document.getElementById("star-toast-later");
+      if (closeBtn) closeBtn.addEventListener("click", closeStarToast);
+      if (laterBtn) laterBtn.addEventListener("click", closeStarToast);
 
       document.querySelectorAll(".lang-btn").forEach(function (btn) {
         btn.addEventListener("click", function () {
@@ -1466,6 +1677,7 @@
       });
 
       applyLang(detectInitialLang());
+      syncGitHubStats();
     })();
   </script>
 </body>
