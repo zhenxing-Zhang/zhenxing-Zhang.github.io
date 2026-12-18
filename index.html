@@ -529,9 +529,10 @@
     /* Download Section */
     .dl-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-      margin-bottom: 22px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 880px;
+      margin: 0 auto 22px;
     }
     .dl-card {
       background: #fff;
@@ -927,11 +928,8 @@
             <a class="btn btn-store" id="btn-hero-store" href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0" target="_blank" rel="noopener" data-i18n="cta_store">
               🪟 微软应用商店一键安装（免费官方签名）
             </a>
-            <a class="btn btn-primary" id="btn-hero-x64" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Win10_Win11_x64.zip" data-i18n="cta_x64">
-              ⬇ Win10 / 11 64 位绿色版（26.46 MB）
-            </a>
-            <a class="btn btn-secondary" id="btn-hero-x86" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Win7_32.zip" data-i18n="cta_x86">
-              ⬇ Win7 32 位全兼容（19.54 MB）
+            <a class="btn btn-primary" id="btn-hero-univ" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Universal.zip" data-i18n="cta_univ">
+              ⬇ 绿色全兼容版（Win7~Win11 · 19.42 MB）
             </a>
           </div>
 
@@ -1090,8 +1088,8 @@
     <section class="section section-soft" id="download">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker" data-i18n="dl_kicker">FREE DOWNLOAD · MICROSOFT STORE &amp; PORTABLE</span>
-          <h2 class="section-title" data-i18n="dl_title">免费下载格审 FormatGuard（v1.1.0 · 微软商店 &amp; 绿色一码双包）</h2>
+          <span class="section-kicker" data-i18n="dl_kicker">FREE DOWNLOAD · MICROSOFT STORE &amp; UNIVERSAL PORTABLE</span>
+          <h2 class="section-title" data-i18n="dl_title">免费下载格审 FormatGuard（v1.1.0 · 微软商店 &amp; 绿色全兼容通用包）</h2>
           <p class="section-lead" data-i18n="dl_lead">全版本功能 100% 一致，免装 Python，19 模块原生 C 机器码加固，个人/高校科研/日常办公免费使用。</p>
         </div>
 
@@ -1100,7 +1098,7 @@
             <div>
               <span class="dl-badge" data-i18n="dl_store_badge">官方商店 · 免蓝屏提示</span>
               <h3 data-i18n="dl_store_title">Microsoft Store 微软应用商店版</h3>
-              <p class="dl-meta" data-i18n="dl_store_meta">适用于 Windows 10 (1809+) / Windows 11 64 位 · 微软官方受信任签名 · 自动安静更新</p>
+              <p class="dl-meta" data-i18n="dl_store_meta">适用于 Windows 10 (1809+) / Windows 11 · 微软官方受信任签名 · 自动安静更新</p>
               <div class="hash-box">
                 <div class="hash-code" id="store-id">Store ID: 9NTL1MQ8FVW0 · GuardShelf.FormatGuard</div>
               </div>
@@ -1110,33 +1108,18 @@
             </a>
           </div>
 
-          <div class="dl-card">
+          <div class="dl-card featured">
             <div>
-              <span class="dl-badge" data-i18n="dl_x64_badge">绿色便携 · 现代 64 位系统</span>
-              <h3 data-i18n="dl_x64_title">Windows 10 / 11（64 位原生版）</h3>
-              <p class="dl-meta" data-i18n="dl_x64_meta">适用于 Windows 10 (1809+) / Windows 11 64 位 · 解压即用 · 26.46 MB</p>
+              <span class="dl-badge" data-i18n="dl_univ_badge">一包通吃 · Win7~Win11 全兼容</span>
+              <h3 data-i18n="dl_univ_title">绿色便携全兼容通用版（FormatGuard_Universal.zip）</h3>
+              <p class="dl-meta" data-i18n="dl_univ_meta">支持 Win7 SP1 (32/64 位)、Win8、Win10、Win11 · 纯英文程序名 · 三层界面兜底 · 19.42 MB</p>
               <div class="hash-box">
-                <div class="hash-code" id="hash-x64">AE51DCE8976DB34A61675D800B0D91FDA0FB8FA346F9969568F98D99D47F6FE1</div>
-                <button type="button" class="btn-copy" data-copy="hash-x64" data-i18n="btn_copy">复制 SHA-256</button>
+                <div class="hash-code" id="hash-univ">30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443</div>
+                <button type="button" class="btn-copy" data-copy="hash-univ" data-i18n="btn_copy">复制 SHA-256</button>
               </div>
             </div>
-            <a class="btn btn-primary" id="btn-dl-x64" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Win10_Win11_x64.zip" data-i18n="dl_x64_btn">
-              ⬇ 下载 FormatGuard_Win10_Win11_x64.zip
-            </a>
-          </div>
-
-          <div class="dl-card">
-            <div>
-              <span class="dl-badge" data-i18n="dl_x86_badge">零补丁全兼容 · Win7~Win11</span>
-              <h3 data-i18n="dl_x86_title">Windows 7 32 位全兼容版</h3>
-              <p class="dl-meta" data-i18n="dl_x86_meta">Win7 SP1 (32/64 位) 至 Win11 三层界面自动兜底 · 19.54 MB</p>
-              <div class="hash-box">
-                <div class="hash-code" id="hash-x86">799D48FBEE9E07C9C472B5F60E231BE1823EE86158C652D651994CDE752F91FC</div>
-                <button type="button" class="btn-copy" data-copy="hash-x86" data-i18n="btn_copy">复制 SHA-256</button>
-              </div>
-            </div>
-            <a class="btn btn-secondary" id="btn-dl-x86" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Win7_32.zip" data-i18n="dl_x86_btn">
-              ⬇ 下载 FormatGuard_Win7_32.zip
+            <a class="btn btn-primary" id="btn-dl-univ" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Universal.zip" data-i18n="dl_univ_btn">
+              ⬇ 下载 FormatGuard_Universal.zip (19.42 MB)
             </a>
           </div>
         </div>
@@ -1144,7 +1127,7 @@
         <div class="verify-strip">
           <div>
             <strong data-i18n="verify_lbl">PowerShell 本地校验命令：</strong>
-            <code>Get-FileHash .\FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256</code>
+            <code>Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256</code>
           </div>
           <div>
             <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/latest" target="_blank" rel="noopener" data-i18n="verify_releases">查看全部 Releases 历史与演示视频 ↗</a>
@@ -1158,7 +1141,7 @@
           </div>
           <div class="faq-item">
             <h4 data-i18n="faq2_q">支持哪些文档格式？老 Win7 电脑需要注意什么？</h4>
-            <p data-i18n="faq2_a">支持 .docx、.doc、.wps（.doc/.wps 自动借助本机 Word/WPS 无损转换处理）。老 Win7 若首次启动提示缺少界面内核，仅需离线安装一次微软官方 Edge WebView2 Runtime v109 (x86)，详见包内说明文档。</p>
+            <p data-i18n="faq2_a">支持 .docx、.doc、.wps 与上万页超大文档智能分章审查。v1.1.0 绿色全兼容通用版（FormatGuard_Universal.zip）已内置零 CRT 外壳与微软原版 UCRT，即使老 Win7 未装 WebView2 也会自动平滑切换本地浏览器或纯 Win32 经典桌面，真正免补丁开箱即用。</p>
           </div>
         </div>
       </div>
@@ -1267,8 +1250,7 @@
           hero_tagline: "100% 纯离线 Word / WPS 格式审查与实时修订工作台",
           hero_desc: "核心引擎完全本地运行，直接精准解析并修改 <strong>.docx OOXML XML</strong> 格式节点（或联动本机真实 Word / WPS 原生修订）——<strong>零云端上传、零 AI 幻觉、千页万页智能分章流畅审修</strong>，已上线微软应用商店，绿色版兼容 Win7（32 位）至 Win11（64 位）。",
           cta_store: "🪟 微软应用商店一键安装（免费官方签名）",
-          cta_x64: "⬇ Win10 / 11 64 位绿色版（26.46 MB）",
-          cta_x86: "⬇ Win7 32 位全兼容（19.54 MB）",
+          cta_univ: "⬇ 绿色全兼容版（Win7~Win11 · 19.42 MB）",
           link_video: "🎬 v1.1.0 完整 27:08 全 24 章英文口语·双语字幕详细教程 (83.2 MB)",
           link_manual: "📖 中文完整图文使用手册",
           link_sha: "🛡️ SHA-256 完整性校验",
@@ -1324,21 +1306,17 @@
           tab_detail: "独立模式 · 批注气球与撤回",
           tab_rulecard: "轻量规则卡微调",
           tab_templates: "多来源模板导入",
-          dl_kicker: "FREE DOWNLOAD · MICROSOFT STORE &amp; PORTABLE",
-          dl_title: "免费下载格审 FormatGuard（v1.1.0 · 微软商店 &amp; 绿色一码双包）",
+          dl_kicker: "FREE DOWNLOAD · MICROSOFT STORE &amp; UNIVERSAL PORTABLE",
+          dl_title: "免费下载格审 FormatGuard（v1.1.0 · 微软商店 &amp; 绿色全兼容通用包）",
           dl_lead: "全版本功能 100% 一致，免装 Python，19 模块原生 C 机器码加固，个人/高校科研/日常办公免费使用。",
           dl_store_badge: "官方商店 · 免蓝屏提示",
           dl_store_title: "Microsoft Store 微软应用商店版",
-          dl_store_meta: "适用于 Windows 10 (1809+) / Windows 11 64 位 · 微软官方受信任签名 · 自动安静更新",
+          dl_store_meta: "适用于 Windows 10 (1809+) / Windows 11 · 微软官方受信任签名 · 自动安静更新",
           dl_store_btn: "🪟 前往 Microsoft Store 一键安装 ↗",
-          dl_x64_badge: "绿色便携 · 现代 64 位系统",
-          dl_x64_title: "Windows 10 / 11（64 位原生版）",
-          dl_x64_meta: "适用于 Windows 10 (1809+) / Windows 11 64 位 · 解压即用 · 26.46 MB",
-          dl_x64_btn: "⬇ 下载 FormatGuard_Win10_Win11_x64.zip",
-          dl_x86_badge: "零补丁全兼容 · Win7~Win11",
-          dl_x86_title: "Windows 7 32 位全兼容版",
-          dl_x86_meta: "Win7 SP1 (32/64 位) 至 Win11 三层界面自动兜底 · 19.54 MB",
-          dl_x86_btn: "⬇ 下载 FormatGuard_Win7_32.zip",
+          dl_univ_badge: "一包通吃 · Win7~Win11 全兼容",
+          dl_univ_title: "绿色便携全兼容通用版（FormatGuard_Universal.zip）",
+          dl_univ_meta: "支持 Win7 SP1 (32/64 位)、Win8、Win10、Win11 · 纯英文程序名 · 三层界面兜底 · 19.42 MB",
+          dl_univ_btn: "⬇ 下载 FormatGuard_Universal.zip (19.42 MB)",
           btn_copy: "复制 SHA-256",
           btn_copied: "已复制 ✓",
           verify_lbl: "PowerShell 本地校验命令：",
@@ -1346,7 +1324,7 @@
           faq1_q: "绿色便携版弹出蓝色“Windows 已保护你的电脑”怎么办？",
           faq1_a: "Win10/11 用户推荐直接从上方 <strong>Microsoft Store 微软应用商店</strong> 免费安装（微软官方签名，零弹窗）。若使用绿色便携压缩包，核对 SHA-256 一致后点「更多信息」→「仍要运行」即可，也可拔网线验证零联网。",
           faq2_q: "支持哪些文档格式？老 Win7 电脑需要注意什么？",
-          faq2_a: "支持 .docx、.doc、.wps 与上万页超大文档智能分章审查。v1.1.0 Win7 32 位全兼容版已内置零 CRT 外壳与微软原版 UCRT，即使老 Win7 未装 WebView2 也会自动平滑切换本地浏览器或纯 Win32 经典桌面，真正免补丁开箱即用。",
+          faq2_a: "支持 .docx、.doc、.wps 与上万页超大文档智能分章审查。v1.1.0 绿色全兼容通用版（FormatGuard_Universal.zip）已内置零 CRT 外壳与微软原版 UCRT，即使老 Win7 未装 WebView2 也会自动平滑切换本地浏览器或纯 Win32 经典桌面，真正免补丁开箱即用。",
           suite_kicker: "GUARDSHELF SUITE",
           suite_title: "格盾工具架 GuardShelf · 纯离线零幻觉桌面效率套件",
           suite_lead: "统一坚持四大原则：100% 本地纯离线 · 确定性算法零 AI 幻觉 · 免装环境绿色便携 · 覆盖 Win7~Win11。",
@@ -1382,8 +1360,7 @@
           hero_tagline: "100% Pure-Offline Word / WPS Format Auditor & Live Track-Changes Workbench",
           hero_desc: "Powered by a deterministic local rule engine that edits <strong>.docx OOXML XML</strong> formatting nodes directly (or drives local Microsoft Word / WPS native Track Changes) — <strong>zero cloud uploads, zero AI hallucinations, 10,000+ page Chapter Mode</strong>. Now live on Microsoft Store, plus zero-patch portable ZIPs from Win7 to Win11.",
           cta_store: "🪟 Install Free on Microsoft Store",
-          cta_x64: "⬇ Win10 / 11 64-bit Portable (26.46 MB)",
-          cta_x86: "⬇ Win7 32-bit Universal (19.54 MB)",
+          cta_univ: "⬇ Download Universal Portable (Win7–Win11 · 19.42 MB)",
           link_video: "🎬 v1.1.0 Full 27:08 24-Chapter English Walkthrough · Dual EN/ZH Subtitles (83.2 MB)",
           link_manual: "📖 Full English User Manual",
           link_sha: "🛡️ SHA-256 Verification",
@@ -1439,21 +1416,17 @@
           tab_detail: "Standalone · Redlines & Undo",
           tab_rulecard: "Lightweight Rule Card",
           tab_templates: "Template Import Menu",
-          dl_kicker: "FREE DOWNLOAD · MICROSOFT STORE &amp; PORTABLE",
-          dl_title: "Download FormatGuard Free (v1.1.0 · Microsoft Store &amp; Portable ZIPs)",
-          dl_lead: "100% identical features across all editions. Zero Python required, 19-module native C-compiled core engine — free for personal, academic, and office use.",
+          dl_kicker: "FREE DOWNLOAD · MICROSOFT STORE &amp; UNIVERSAL PORTABLE",
+          dl_title: "Download FormatGuard Free (v1.1.0 · Microsoft Store &amp; Universal Portable)",
+          dl_lead: "One clean universal build covering Win7 through Win11. Zero Python required, 19-module native C-compiled core engine — free for personal, academic, and office use.",
           dl_store_badge: "Official Store · Microsoft-Signed",
           dl_store_title: "Microsoft Store Edition",
-          dl_store_meta: "For Windows 10 (1809+) / Windows 11 64-bit · Zero SmartScreen Popups · Automatic Updates",
+          dl_store_meta: "For Windows 10 (1809+) / Windows 11 · Zero SmartScreen Popups · Automatic Updates",
           dl_store_btn: "🪟 Get it from Microsoft Store ↗",
-          dl_x64_badge: "Portable ZIP · Modern 64-bit",
-          dl_x64_title: "Windows 10 / 11 (64-bit Native)",
-          dl_x64_meta: "For Windows 10 (1809+) / Windows 11 64-bit · Unzip & Run · 26.46 MB",
-          dl_x64_btn: "⬇ Download FormatGuard_Win10_Win11_x64.zip",
-          dl_x86_badge: "Zero-Patch Universal · Win7–Win11",
-          dl_x86_title: "Windows 7 32-bit Universal",
-          dl_x86_meta: "Win7 SP1 (32/64-bit) to Win11 · 3-Tier UI Fallback · 19.54 MB",
-          dl_x86_btn: "⬇ Download FormatGuard_Win7_32.zip",
+          dl_univ_badge: "All-in-One · Win7–Win11 Universal",
+          dl_univ_title: "Universal Portable ZIP (FormatGuard_Universal.zip)",
+          dl_univ_meta: "Works on Win7 SP1 (32/64-bit), Win8, Win10 & Win11 · Pure-English FormatGuard.exe · 3-Tier UI Fallback · 19.42 MB",
+          dl_univ_btn: "⬇ Download FormatGuard_Universal.zip (19.42 MB)",
           btn_copy: "Copy SHA-256",
           btn_copied: "Copied ✓",
           verify_lbl: "Verify Integrity in PowerShell:",
@@ -1461,7 +1434,7 @@
           faq1_q: 'Why does Windows SmartScreen appear on portable ZIP builds?',
           faq1_a: 'Win10/11 users can install the Microsoft-signed version directly from the <strong>Microsoft Store</strong> above with zero popups. For portable ZIPs, verify the SHA-256 checksum and click "More info" → "Run anyway" (you can unplug your network first to verify zero outbound traffic).',
           faq2_q: "Which formats are supported? Any prerequisites for Windows 7?",
-          faq2_a: "Supports .docx, .doc, .wps, and 10,000+ page Chapter Mode. The v1.1.0 Win7 32-bit build bundles a zero-CRT launcher, official Microsoft Win7 UCRT, and a 3-tier UI fallback (WebView2 → Offline Browser → Pure Win32 Classic Desktop) requiring zero patches.",
+          faq2_a: "Supports .docx, .doc, .wps, and 10,000+ page Chapter Mode. The v1.1.0 Universal Portable package (FormatGuard_Universal.zip) bundles a zero-CRT launcher, official Microsoft Win7 UCRT, and a 3-tier UI fallback (WebView2 → Offline Browser → Pure Win32 Classic Desktop) requiring zero patches.",
           suite_kicker: "GUARDSHELF SUITE",
           suite_title: "GuardShelf · Pure-Offline, Zero-Hallucination Desktop Suite",
           suite_lead: "Every utility shares four core principles: 100% offline local execution, deterministic zero-hallucination engines, portable zero-setup delivery, and Windows 7–11 compatibility.",
@@ -1645,7 +1618,7 @@
         if (!starToast) return;
         starToast.classList.remove("open");
       }
-      ["btn-hero-store", "btn-hero-x64", "btn-hero-x86", "btn-dl-store", "btn-dl-x64", "btn-dl-x86"].forEach(function (id) {
+      ["btn-hero-store", "btn-hero-univ", "btn-dl-store", "btn-dl-univ"].forEach(function (id) {
         const el = document.getElementById(id);
         if (el) el.addEventListener("click", openStarToast);
       });
