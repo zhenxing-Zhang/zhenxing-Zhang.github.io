@@ -89,6 +89,9 @@
       padding-left: 8px;
       border-left: 1px solid var(--border-strong);
     }
+    html[lang="en"] .brand-sub {
+      display: none;
+    }
     .nav-links {
       display: flex;
       align-items: center;
@@ -149,6 +152,7 @@
       padding: 58px 0 54px;
       background: linear-gradient(180deg, #f3faf7 0%, #ffffff 100%);
       border-bottom: 1px solid var(--border);
+      scroll-margin-top: 72px;
     }
     .hero-grid {
       display: grid;
@@ -206,8 +210,8 @@
       color: var(--ink-2);
     }
     .cta-row {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 12px;
       margin-bottom: 14px;
     }
@@ -216,13 +220,19 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 20px;
+      padding: 12px 16px;
       border-radius: 10px;
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 600;
+      white-space: nowrap;
       cursor: pointer;
       border: 1px solid transparent;
       transition: all 0.16s ease;
+    }
+    .ico-ms {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
     }
     .btn-primary {
       background: var(--brand);
@@ -335,6 +345,7 @@
     /* Sections */
     .section {
       padding: 64px 0;
+      scroll-margin-top: 72px;
     }
     .section-soft {
       background: var(--bg-soft);
@@ -857,7 +868,7 @@
     }
     @media (max-width: 640px) {
       .hero-title { font-size: 28px; }
-      .feat-grid, .dl-grid, .suite-grid, .faq-grid, .trust-strip { grid-template-columns: 1fr; }
+      .cta-row, .feat-grid, .dl-grid, .suite-grid, .faq-grid, .trust-strip { grid-template-columns: 1fr; }
       .compare-table { display: block; overflow-x: auto; }
       .brand-sub { display: none; }
     }
@@ -926,16 +937,17 @@
 
           <div class="cta-row">
             <a class="btn btn-store" id="btn-hero-store" href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0" target="_blank" rel="noopener" data-i18n="cta_store">
-              🪟 微软应用商店一键安装（免费官方签名）
+              <svg class="ico-ms" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="1" width="6.2" height="6.2" rx="1"/><rect x="1" y="8.8" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="8.8" width="6.2" height="6.2" rx="1"/></svg>
+              微软应用商店一键安装
             </a>
             <a class="btn btn-primary" id="btn-hero-univ" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Universal.zip" data-i18n="cta_univ">
-              ⬇ 绿色全兼容版（Win7~Win11 · 19.42 MB）
+              ⬇ 绿色全兼容版 (19.42 MB)
             </a>
           </div>
 
           <div class="hero-sublinks">
             <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4" data-i18n="link_video">🎬 v1.1.0 完整 27:08 全 24 章英文口语·双语字幕详细教程 (83.2 MB)</a>
-            <a id="link-manual" href="https://github.com/zhenxing-Zhang/FormatGuard/blob/main/docs/USER_MANUAL_ZH.md" target="_blank" rel="noopener" data-i18n="link_manual">📖 图文使用手册</a>
+            <a id="link-manual" href="https://github.com/zhenxing-Zhang/FormatGuard/blob/main/docs/USER_MANUAL_ZH.md" target="_blank" rel="noopener" data-i18n="link_manual"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>中文完整图文使用手册</a>
             <a href="#download" data-i18n="link_sha">🛡️ SHA-256 完整性校验</a>
           </div>
 
@@ -1104,7 +1116,8 @@
               </div>
             </div>
             <a class="btn btn-store" id="btn-dl-store" href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0" target="_blank" rel="noopener" data-i18n="dl_store_btn">
-              🪟 前往 Microsoft Store 一键安装 ↗
+              <svg class="ico-ms" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="1" width="6.2" height="6.2" rx="1"/><rect x="1" y="8.8" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="8.8" width="6.2" height="6.2" rx="1"/></svg>
+              前往 Microsoft Store 安装 ↗
             </a>
           </div>
 
@@ -1119,7 +1132,7 @@
               </div>
             </div>
             <a class="btn btn-primary" id="btn-dl-univ" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Universal.zip" data-i18n="dl_univ_btn">
-              ⬇ 下载 FormatGuard_Universal.zip (19.42 MB)
+              ⬇ 下载 FormatGuard_Universal.zip
             </a>
           </div>
         </div>
@@ -1196,7 +1209,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>格盾工具架 GuardShelf</strong> · <span data-i18n="footer_copy">纯静态零追踪官网（无 Cookie、无第三方统计脚本）</span>
+        <strong data-i18n="footer_brand">格盾工具架 GuardShelf</strong> · <span data-i18n="footer_copy">纯静态零追踪官网（无 Cookie、无第三方统计脚本）</span>
       </div>
       <div class="footer-links">
         <a href="https://github.com/zhenxing-Zhang/FormatGuard" target="_blank" rel="noopener">GitHub</a>
@@ -1249,10 +1262,10 @@
           hero_title: "格审 FormatGuard",
           hero_tagline: "100% 纯离线 Word / WPS 格式审查与实时修订工作台",
           hero_desc: "核心引擎完全本地运行，直接精准解析并修改 <strong>.docx OOXML XML</strong> 格式节点（或联动本机真实 Word / WPS 原生修订）——<strong>零云端上传、零 AI 幻觉、千页万页智能分章流畅审修</strong>，已上线微软应用商店，绿色版兼容 Win7（32 位）至 Win11（64 位）。",
-          cta_store: "🪟 微软应用商店一键安装（免费官方签名）",
-          cta_univ: "⬇ 绿色全兼容版（Win7~Win11 · 19.42 MB）",
+          cta_store: '<svg class="ico-ms" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="1" width="6.2" height="6.2" rx="1"/><rect x="1" y="8.8" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="8.8" width="6.2" height="6.2" rx="1"/></svg>微软应用商店一键安装',
+          cta_univ: "⬇ 绿色全兼容版 (19.42 MB)",
           link_video: "🎬 v1.1.0 完整 27:08 全 24 章英文口语·双语字幕详细教程 (83.2 MB)",
-          link_manual: "📖 中文完整图文使用手册",
+          link_manual: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>中文完整图文使用手册',
           link_sha: "🛡️ SHA-256 完整性校验",
           pill_1: "🔒 核心审查 100% 离线零上传",
           pill_2: "📐 直接改 XML · 零 AI 幻觉",
@@ -1312,11 +1325,11 @@
           dl_store_badge: "官方商店 · 免蓝屏提示",
           dl_store_title: "Microsoft Store 微软应用商店版",
           dl_store_meta: "适用于 Windows 10 (1809+) / Windows 11 · 微软官方受信任签名 · 自动安静更新",
-          dl_store_btn: "🪟 前往 Microsoft Store 一键安装 ↗",
+          dl_store_btn: '<svg class="ico-ms" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="1" width="6.2" height="6.2" rx="1"/><rect x="1" y="8.8" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="8.8" width="6.2" height="6.2" rx="1"/></svg>前往 Microsoft Store 安装 ↗',
           dl_univ_badge: "一包通吃 · Win7~Win11 全兼容",
           dl_univ_title: "绿色便携全兼容通用版（FormatGuard_Universal.zip）",
           dl_univ_meta: "支持 Win7 SP1 (32/64 位)、Win8、Win10、Win11 · 纯英文程序名 · 三层界面兜底 · 19.42 MB",
-          dl_univ_btn: "⬇ 下载 FormatGuard_Universal.zip (19.42 MB)",
+          dl_univ_btn: "⬇ 下载 FormatGuard_Universal.zip",
           btn_copy: "复制 SHA-256",
           btn_copied: "已复制 ✓",
           verify_lbl: "PowerShell 本地校验命令：",
@@ -1336,6 +1349,7 @@
           s_more_t: "更多纯离线工具",
           s_more_d: "持续围绕本地高效办公与科研文档处理打磨新成员，一切坚持纯离线零上传与确定性输出，成熟后陆续发布。",
           suite_feedback: "💡 有需求或建议？欢迎在 GitHub Issues 留言 ↗",
+          footer_brand: "格盾工具架 GuardShelf",
           footer_copy: "纯静态零追踪官网（无 Cookie、无第三方统计脚本）",
           ft_priv: "隐私政策",
           ft_lic: "许可协议",
@@ -1359,10 +1373,10 @@
           hero_title: "FormatGuard",
           hero_tagline: "100% Pure-Offline Word / WPS Format Auditor & Live Track-Changes Workbench",
           hero_desc: "Powered by a deterministic local rule engine that edits <strong>.docx OOXML XML</strong> formatting nodes directly (or drives local Microsoft Word / WPS native Track Changes) — <strong>zero cloud uploads, zero AI hallucinations, 10,000+ page Chapter Mode</strong>. Now live on Microsoft Store, plus zero-patch portable ZIPs from Win7 to Win11.",
-          cta_store: "🪟 Install Free on Microsoft Store",
-          cta_univ: "⬇ Download Universal Portable (Win7–Win11 · 19.42 MB)",
+          cta_store: '<svg class="ico-ms" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="1" width="6.2" height="6.2" rx="1"/><rect x="1" y="8.8" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="8.8" width="6.2" height="6.2" rx="1"/></svg>Install on Microsoft Store',
+          cta_univ: "⬇ Universal Portable (19.42 MB)",
           link_video: "🎬 v1.1.0 Full 27:08 24-Chapter English Walkthrough · Dual EN/ZH Subtitles (83.2 MB)",
-          link_manual: "📖 Full English User Manual",
+          link_manual: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Full English User Manual',
           link_sha: "🛡️ SHA-256 Verification",
           pill_1: "🔒 100% Offline Core · Zero Uploads",
           pill_2: "📐 Direct XML Edits · 0 AI Hallucinations",
@@ -1422,11 +1436,11 @@
           dl_store_badge: "Official Store · Microsoft-Signed",
           dl_store_title: "Microsoft Store Edition",
           dl_store_meta: "For Windows 10 (1809+) / Windows 11 · Zero SmartScreen Popups · Automatic Updates",
-          dl_store_btn: "🪟 Get it from Microsoft Store ↗",
+          dl_store_btn: '<svg class="ico-ms" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="1" width="6.2" height="6.2" rx="1"/><rect x="1" y="8.8" width="6.2" height="6.2" rx="1"/><rect x="8.8" y="8.8" width="6.2" height="6.2" rx="1"/></svg>Get it from Microsoft Store ↗',
           dl_univ_badge: "All-in-One · Win7–Win11 Universal",
           dl_univ_title: "Universal Portable ZIP (FormatGuard_Universal.zip)",
           dl_univ_meta: "Works on Win7 SP1 (32/64-bit), Win8, Win10 & Win11 · Pure-English FormatGuard.exe · 3-Tier UI Fallback · 19.42 MB",
-          dl_univ_btn: "⬇ Download FormatGuard_Universal.zip (19.42 MB)",
+          dl_univ_btn: "⬇ Download FormatGuard_Universal.zip",
           btn_copy: "Copy SHA-256",
           btn_copied: "Copied ✓",
           verify_lbl: "Verify Integrity in PowerShell:",
@@ -1446,6 +1460,7 @@
           s_more_t: "More Offline Utilities",
           s_more_d: "Additional local-first desktop utilities built on the same zero-upload, deterministic principles will be announced once ready.",
           suite_feedback: "💡 Have feedback or feature ideas? Share them on GitHub Issues ↗",
+          footer_brand: "GuardShelf",
           footer_copy: "Pure Static Zero-Tracking Site (No Cookies, No Analytics Scripts)",
           ft_priv: "Privacy Policy",
           ft_lic: "License",
