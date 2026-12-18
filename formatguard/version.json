@@ -1,19 +1,22 @@
 {
   "app": "FormatGuard",
   "suite": "GuardShelf",
-  "latest_version": "1.0.0",
-  "published_at": "2026-12-13",
+  "latest_version": "1.1.0",
+  "published_at": "2026-12-18",
   "website_url": "https://zhenxing-zhang.github.io/",
   "download_url": "https://zhenxing-zhang.github.io/#download",
+  "store_url": "https://apps.microsoft.com/detail/9NTL1MQ8FVW0",
   "release_url": "https://github.com/zhenxing-Zhang/FormatGuard/releases/latest",
   "notes_zh": [
-    "格审 FormatGuard v1.0.0 正式发布（格盾工具架 GuardShelf 旗舰 #01 · 双架构 17 模块原生 C 加固版）",
-    "100% 纯离线本地运行，直接精准修改 OOXML XML 格式节点，零 AI 幻觉、原稿绝对只读",
-    "内置纯手动「检查新版本」按钮（平时 0 后台联网）、内嵌真实 Word / WPS 实时修订与全栈公式识别"
+    "格审 FormatGuard v1.1.0 正式发布（微软应用商店 9NTL1MQ8FVW0 同步上线 · 19 模块原生 C 机器码加固）",
+    "千页/上万页超大文档智能分章模式：硬件自适应阈值、锁域只读镜像 + 安全改字保护胶囊、O(1) 低内存流式导出与零篡改结构校验",
+    "四象限全功能统一（非内嵌/内嵌 Word/WPS × 分章/整篇 100% 审查等价）：焦橙色标题越级独立告警框、局部精标单点修复、0ms 弹射定位、纸面按色过滤与顶部当前段实时字体读数",
+    "六分区悬浮规则卡（1~9 级可增删标题 + 混搭连号）、10 项中英双语标点与国标空格精检、8 档中英独立图题/表题空格、表格封装组合子图识别与 Win7 SP1 零补丁三层兜底全兼容"
   ],
   "notes_en": [
-    "FormatGuard v1.0.0 official release (GuardShelf Flagship #01 · dual-arch 17-module native C hardened builds)",
-    "100% pure-offline local OOXML engine with zero AI hallucinations and strictly read-only originals",
-    "Includes strictly opt-in manual Check for Updates, live embedded Word / WPS Track Changes, and full-stack equation auditing"
+    "FormatGuard v1.1.0 Official Release (Live on Microsoft Store 9NTL1MQ8FVW0 · 19-module native C hardened builds)",
+    "1,000–10,000+ Page Mega-Document Chapter Mode: hardware-adaptive slicing, locked-field read-only Word mirror + Safe Text capsule editor, and O(1)-RAM streaming export with Zero-Tampering Integrity Gate",
+    "Full 4-Quadrant Feature Union (Standalone/Embedded Word/WPS x Chapter/Full-Doc 100% audit parity): burnt-orange heading-jump alert boxes, pinpoint single-spot repair, 0ms snap-jump, live Word paper color filtering & unified top font/layout readout",
+    "Compact 6-partition Rule Card (1–9 deletable heading levels + mixed sub-chain numbering), 10 bilingual punctuation/whitespace checks, 8 independent ZH/EN caption spacing slots, subfigure-table recognition, and zero-patch Win7 SP1 3-tier rescue"
   ]
 }

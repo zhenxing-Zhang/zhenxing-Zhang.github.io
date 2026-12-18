@@ -234,6 +234,16 @@
       color: #fff;
       transform: translateY(-1px);
     }
+    .btn-store {
+      background: #0f172a;
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.22);
+    }
+    .btn-store:hover {
+      background: #1e293b;
+      color: #fff;
+      transform: translateY(-1px);
+    }
     .btn-secondary {
       background: #fff;
       color: var(--ink);
@@ -519,8 +529,8 @@
     /* Download Section */
     .dl-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
       margin-bottom: 22px;
     }
     .dl-card {
@@ -840,6 +850,7 @@
     @media (max-width: 960px) {
       .hero-grid { grid-template-columns: 1fr; }
       .feat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .dl-grid { grid-template-columns: 1fr; }
       .suite-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .nav-links { display: none; }
     }
@@ -895,7 +906,7 @@
           <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:18px;">
             <div class="eyebrow" style="margin-bottom:0;">
               <span class="eyebrow-dot"></span>
-              <span data-i18n="hero_eyebrow">格盾工具架 GuardShelf · 旗舰 #01 · v1.0.0 正式版</span>
+              <span data-i18n="hero_eyebrow">格盾工具架 GuardShelf · 旗舰 #01 · v1.1.0 正式版</span>
             </div>
             <a id="hero-gh-stats" class="hero-gh-stats" style="display:none;margin-left:0;" href="https://github.com/zhenxing-Zhang/FormatGuard" target="_blank" rel="noopener"></a>
           </div>
@@ -913,16 +924,19 @@
           </p>
 
           <div class="cta-row">
-            <a class="btn btn-primary" id="btn-hero-x64" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.0.0/FormatGuard_Win10_Win11_x64.zip" data-i18n="cta_x64">
-              ⬇ 下载 Win10 / Win11 64 位（24.27 MB）
+            <a class="btn btn-store" id="btn-hero-store" href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0" target="_blank" rel="noopener" data-i18n="cta_store">
+              🪟 微软应用商店一键安装（免费官方签名）
             </a>
-            <a class="btn btn-secondary" id="btn-hero-x86" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.0.0/FormatGuard_Win7_32.zip" data-i18n="cta_x86">
-              ⬇ Win7 32 位全兼容（16.40 MB）
+            <a class="btn btn-primary" id="btn-hero-x64" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Win10_Win11_x64.zip" data-i18n="cta_x64">
+              ⬇ Win10 / 11 64 位绿色版（26.46 MB）
+            </a>
+            <a class="btn btn-secondary" id="btn-hero-x86" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Win7_32.zip" data-i18n="cta_x86">
+              ⬇ Win7 32 位全兼容（19.54 MB）
             </a>
           </div>
 
           <div class="hero-sublinks">
-            <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.0.0/FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4" data-i18n="link_video">🎬 1080p 双语实操演示视频 (8.4 MB)</a>
+            <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4" data-i18n="link_video">🎬 v1.1.0 全 24 章 1080p 双语详细教程视频</a>
             <a id="link-manual" href="https://github.com/zhenxing-Zhang/FormatGuard/blob/main/docs/USER_MANUAL_ZH.md" target="_blank" rel="noopener" data-i18n="link_manual">📖 图文使用手册</a>
             <a href="#download" data-i18n="link_sha">🛡️ SHA-256 完整性校验</a>
           </div>
@@ -1076,38 +1090,52 @@
     <section class="section section-soft" id="download">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker" data-i18n="dl_kicker">FREE PORTABLE DOWNLOAD</span>
-          <h2 class="section-title" data-i18n="dl_title">免费下载格审 FormatGuard（v1.0.0 · 双架构一码双包）</h2>
-          <p class="section-lead" data-i18n="dl_lead">两个版本功能 100% 一致，免安装、免装 Python，核心引擎已做原生机器码加固，个人/高校科研/日常办公免费使用。</p>
+          <span class="section-kicker" data-i18n="dl_kicker">FREE DOWNLOAD · MICROSOFT STORE &amp; PORTABLE</span>
+          <h2 class="section-title" data-i18n="dl_title">免费下载格审 FormatGuard（v1.1.0 · 微软商店 &amp; 绿色一码双包）</h2>
+          <p class="section-lead" data-i18n="dl_lead">全版本功能 100% 一致，免装 Python，19 模块原生 C 机器码加固，个人/高校科研/日常办公免费使用。</p>
         </div>
 
         <div class="dl-grid">
           <div class="dl-card featured">
             <div>
-              <span class="dl-badge" data-i18n="dl_x64_badge">推荐 · 现代 64 位系统</span>
-              <h3 data-i18n="dl_x64_title">Windows 10 / 11（64 位原生版）</h3>
-              <p class="dl-meta" data-i18n="dl_x64_meta">适用于 Windows 10 (1809+) / Windows 11 64 位 · 解压即用 · 24.27 MB</p>
+              <span class="dl-badge" data-i18n="dl_store_badge">官方商店 · 免蓝屏提示</span>
+              <h3 data-i18n="dl_store_title">Microsoft Store 微软应用商店版</h3>
+              <p class="dl-meta" data-i18n="dl_store_meta">适用于 Windows 10 (1809+) / Windows 11 64 位 · 微软官方受信任签名 · 自动安静更新</p>
               <div class="hash-box">
-                <div class="hash-code" id="hash-x64">68E793C6A1B3AB898951B5A5B920CA0B26C732401C77C3267D6065132EDB1AD2</div>
+                <div class="hash-code" id="store-id">Store ID: 9NTL1MQ8FVW0 · GuardShelf.FormatGuard</div>
+              </div>
+            </div>
+            <a class="btn btn-store" id="btn-dl-store" href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0" target="_blank" rel="noopener" data-i18n="dl_store_btn">
+              🪟 前往 Microsoft Store 一键安装 ↗
+            </a>
+          </div>
+
+          <div class="dl-card">
+            <div>
+              <span class="dl-badge" data-i18n="dl_x64_badge">绿色便携 · 现代 64 位系统</span>
+              <h3 data-i18n="dl_x64_title">Windows 10 / 11（64 位原生版）</h3>
+              <p class="dl-meta" data-i18n="dl_x64_meta">适用于 Windows 10 (1809+) / Windows 11 64 位 · 解压即用 · 26.46 MB</p>
+              <div class="hash-box">
+                <div class="hash-code" id="hash-x64">AE51DCE8976DB34A61675D800B0D91FDA0FB8FA346F9969568F98D99D47F6FE1</div>
                 <button type="button" class="btn-copy" data-copy="hash-x64" data-i18n="btn_copy">复制 SHA-256</button>
               </div>
             </div>
-            <a class="btn btn-primary" id="btn-dl-x64" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.0.0/FormatGuard_Win10_Win11_x64.zip" data-i18n="dl_x64_btn">
+            <a class="btn btn-primary" id="btn-dl-x64" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Win10_Win11_x64.zip" data-i18n="dl_x64_btn">
               ⬇ 下载 FormatGuard_Win10_Win11_x64.zip
             </a>
           </div>
 
           <div class="dl-card">
             <div>
-              <span class="dl-badge" data-i18n="dl_x86_badge">老机全兼容 · Win7~Win11</span>
+              <span class="dl-badge" data-i18n="dl_x86_badge">零补丁全兼容 · Win7~Win11</span>
               <h3 data-i18n="dl_x86_title">Windows 7 32 位全兼容版</h3>
-              <p class="dl-meta" data-i18n="dl_x86_meta">适用于 Windows 7 SP1 (32/64 位) / Win8 / Win10 / Win11 · 16.40 MB</p>
+              <p class="dl-meta" data-i18n="dl_x86_meta">Win7 SP1 (32/64 位) 至 Win11 三层界面自动兜底 · 19.54 MB</p>
               <div class="hash-box">
-                <div class="hash-code" id="hash-x86">70187513363213EFCB35CD2FCBC11E54AE45A661D67A4877D6DF4CDD8952B925</div>
+                <div class="hash-code" id="hash-x86">799D48FBEE9E07C9C472B5F60E231BE1823EE86158C652D651994CDE752F91FC</div>
                 <button type="button" class="btn-copy" data-copy="hash-x86" data-i18n="btn_copy">复制 SHA-256</button>
               </div>
             </div>
-            <a class="btn btn-secondary" id="btn-dl-x86" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.0.0/FormatGuard_Win7_32.zip" data-i18n="dl_x86_btn">
+            <a class="btn btn-secondary" id="btn-dl-x86" href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Win7_32.zip" data-i18n="dl_x86_btn">
               ⬇ 下载 FormatGuard_Win7_32.zip
             </a>
           </div>
@@ -1149,7 +1177,7 @@
           <article class="suite-card live">
             <div class="suite-top">
               <img class="suite-badge-img" src="assets/logo.png" alt="FormatGuard" />
-              <span class="status-pill status-live" data-i18n="st_live">已发布 v1.0.0</span>
+              <span class="status-pill status-live" data-i18n="st_live">已发布 v1.1.0</span>
             </div>
             <h3 data-i18n="s1_t">格审 FormatGuard</h3>
             <div class="suite-en">Word / WPS Document Auditor</div>
@@ -1234,13 +1262,14 @@
           toast_body: "格审 100% 免费且纯离线运行。如果它帮您省下了宝贵的排版时间，欢迎到 GitHub 点一颗 <strong>⭐ Star</strong> 支持我们持续迭代！",
           toast_cta: "⭐ 前往 GitHub 点星 ↗",
           toast_later: "稍后再说",
-          hero_eyebrow: "格盾工具架 GuardShelf · 旗舰 #01 · v1.0.0 正式版",
+          hero_eyebrow: "格盾工具架 GuardShelf · 旗舰 #01 · v1.1.0 正式版",
           hero_title: "格审 FormatGuard",
           hero_tagline: "100% 纯离线 Word / WPS 格式审查与实时修订工作台",
-          hero_desc: "核心引擎完全本地运行，直接精准解析并修改 <strong>.docx OOXML XML</strong> 格式节点（或联动本机真实 Word / WPS 原生修订）——<strong>零云端上传、零 AI 幻觉、绝不篡改正文与数据</strong>，解压即用，兼容 Windows 7（32 位）至 Windows 11（64 位）。",
-          cta_x64: "⬇ 下载 Win10 / Win11 64 位（24.27 MB）",
-          cta_x86: "⬇ Win7 32 位全兼容（16.40 MB）",
-          link_video: "🎬 1080p 双语实操演示视频 (8.4 MB)",
+          hero_desc: "核心引擎完全本地运行，直接精准解析并修改 <strong>.docx OOXML XML</strong> 格式节点（或联动本机真实 Word / WPS 原生修订）——<strong>零云端上传、零 AI 幻觉、千页万页智能分章流畅审修</strong>，已上线微软应用商店，绿色版兼容 Win7（32 位）至 Win11（64 位）。",
+          cta_store: "🪟 微软应用商店一键安装（免费官方签名）",
+          cta_x64: "⬇ Win10 / 11 64 位绿色版（26.46 MB）",
+          cta_x86: "⬇ Win7 32 位全兼容（19.54 MB）",
+          link_video: "🎬 v1.1.0 全 24 章 1080p 双语详细教程视频",
           link_manual: "📖 中文完整图文使用手册",
           link_sha: "🛡️ SHA-256 完整性校验",
           pill_1: "🔒 核心审查 100% 离线零上传",
@@ -1274,18 +1303,18 @@
           feat_kicker: "CAPABILITIES",
           feat_title: "专为长篇论文、科研报告与规范文档打磨的 6 大硬核能力",
           feat_lead: "不止查错，更直接在真实 Word / WPS 里帮你把格式修干净，原稿始终 100% 只读。",
-          f1_t: "双屏内嵌真实 Word / WPS",
-          f1_d: "左侧内嵌真实 Office 窗口并开启原生修订模式，单条修复 ~260ms 极速生效；内置 Win32 Job 进程守护，退出软件自动安全保存并彻底回收后台实例，零僵尸进程。",
-          f2_t: "六维度 0.5pt 级精准体检",
-          f2_d: "严格区分仿宋_GB2312 与仿宋、0.5pt 字号、中英双字体槽位、1~5 级多级标题、行距与缩进，并支持正文及表格单元格多余空行一键物理清除与撤回。",
-          f3_t: "全栈公式与截图公式识别",
-          f3_d: "覆盖 Word/WPS 原生 OMML、MathType OLE（含 MACROBUTTON 自动编号）、Word #(1) 与老式 EQ 域公式；内置四层纯离线算法区分“公式截图 vs 真插图”并提醒缺号/重号。",
-          f4_t: "大表格表单容器穿透",
-          f4_d: "自动识别高校开题报告、中期考核表、基金申报书等“大单元格套正文”结构，穿透审查内部正文、标题、公式与图表，同时保护外框表单表格不被误改。",
-          f5_t: "「审查完毕」灵活三版本交付",
-          f5_d: "自由勾选输出「已修标亮修订版」（自动清光未修处花底纹，仅对已修处保留翠绿标亮 + 原生红线 + 批注气球）与「干净终稿」（零底纹零修订，直接提交打印）。",
-          f6_t: "多来源模板库 &amp; 中英双语",
-          f6_d: "内置科研报告、学位论文、GB/T 9704 等规范，支持导入 .docx/.dotx/.doc/.wps 范文或粘贴文字要求自动提取规则卡；界面支持中英一键切换与 4 套清爽主题。",
+          f1_t: "四象限统一 · 双屏内嵌真实 Word / WPS",
+          f1_d: "非内嵌与内嵌 Word/WPS（含弹出窗）、分章与整篇 100% 审查等价；焦橙色标题越级独立框、真 Word 深色聚焦框、顶部色标实时滤色与 0ms 弹射定位，退出由 Win32 Job 零僵尸回收。",
+          f2_t: "六分区精简规则卡 & 1~9 级标题与双语标点",
+          f2_d: "支持 1~9 级自由增删标题与混搭相对连号、Word 原生字体/段落/制表位弹窗、10 项中英双语标点与国标空格检查、8 档独立图/表题注空格与单点精准修复。",
+          f3_t: "全栈公式、组合子图与大表格穿透",
+          f3_d: "覆盖 OMML、MathType OLE（含自动编号）、Word #(1) 与 EQ 域公式，四层离线公式截图识别；自动穿透 (a)(b)(c)(d) 组合子图表格及开题/中期大表单容器。",
+          f4_t: "千页/上万页硬件自适应智能分章引擎",
+          f4_d: "1~2 秒流式预检按内存/CPU 自动分章不卡死，内嵌 Word 采用锁域只读镜像保护交叉引用，右侧「安全改字」物理锁定公式/图片/自动编号域，支持 O(1) 流式全篇批修。",
+          f5_t: "「审查完毕」双成品 + 零篡改结构门禁校验",
+          f5_d: "自动清光未修花底纹，自由勾选「已修标亮修订版」与「干净终稿」；整篇与分章统一开启零篡改门禁核验（媒体/公式/OLE/表格全量比对），原稿 100% 只读。",
+          f6_t: "微软商店 + Win7 SP1 零补丁三层兜底",
+          f6_d: "Win10/11 可从微软应用商店一键安装；Win7 老机绿色版内置零 CRT 外壳与微软原版 UCRT，具备 WebView2 / 本地离线浏览器 / 纯 Win32 经典桌面三层自动兜底，界面支持中英切换与 4 套主题。",
           shot_kicker: "REAL-MACHINE SCREENSHOTS",
           shot_title: "实机高清界面预览（中英文视图自动随语言切换）",
           shot_lead: "所有截图均为纯虚构示范报告在真实 Windows 环境下无修饰截取，点击图片可全屏放大查看细节。",
@@ -1295,29 +1324,33 @@
           tab_detail: "独立模式 · 批注气球与撤回",
           tab_rulecard: "轻量规则卡微调",
           tab_templates: "多来源模板导入",
-          dl_kicker: "FREE PORTABLE DOWNLOAD",
-          dl_title: "免费下载格审 FormatGuard（v1.0.0 · 双架构一码双包）",
-          dl_lead: "两个版本功能 100% 一致，免安装、免装 Python，核心引擎已做原生机器码加固，个人/高校科研/日常办公免费使用。",
-          dl_x64_badge: "推荐 · 现代 64 位系统",
+          dl_kicker: "FREE DOWNLOAD · MICROSOFT STORE &amp; PORTABLE",
+          dl_title: "免费下载格审 FormatGuard（v1.1.0 · 微软商店 &amp; 绿色一码双包）",
+          dl_lead: "全版本功能 100% 一致，免装 Python，19 模块原生 C 机器码加固，个人/高校科研/日常办公免费使用。",
+          dl_store_badge: "官方商店 · 免蓝屏提示",
+          dl_store_title: "Microsoft Store 微软应用商店版",
+          dl_store_meta: "适用于 Windows 10 (1809+) / Windows 11 64 位 · 微软官方受信任签名 · 自动安静更新",
+          dl_store_btn: "🪟 前往 Microsoft Store 一键安装 ↗",
+          dl_x64_badge: "绿色便携 · 现代 64 位系统",
           dl_x64_title: "Windows 10 / 11（64 位原生版）",
-          dl_x64_meta: "适用于 Windows 10 (1809+) / Windows 11 64 位 · 解压即用 · 24.27 MB",
+          dl_x64_meta: "适用于 Windows 10 (1809+) / Windows 11 64 位 · 解压即用 · 26.46 MB",
           dl_x64_btn: "⬇ 下载 FormatGuard_Win10_Win11_x64.zip",
-          dl_x86_badge: "老机全兼容 · Win7~Win11",
+          dl_x86_badge: "零补丁全兼容 · Win7~Win11",
           dl_x86_title: "Windows 7 32 位全兼容版",
-          dl_x86_meta: "适用于 Windows 7 SP1 (32/64 位) / Win8 / Win10 / Win11 · 16.40 MB",
+          dl_x86_meta: "Win7 SP1 (32/64 位) 至 Win11 三层界面自动兜底 · 19.54 MB",
           dl_x86_btn: "⬇ 下载 FormatGuard_Win7_32.zip",
           btn_copy: "复制 SHA-256",
           btn_copied: "已复制 ✓",
           verify_lbl: "PowerShell 本地校验命令：",
           verify_releases: "查看全部 Releases 历史与演示视频 ↗",
-          faq1_q: "Windows 弹出蓝色“Windows 已保护你的电脑”怎么办？",
-          faq1_a: "本软件为个人独立发布的纯离线免费工具，暂未购买昂贵的商业 EV 代码签名证书。核对上方 SHA-256 一致后，点击蓝屏弹窗中的「更多信息」→「仍要运行」即可，也可直接拔网线验证零联网。",
+          faq1_q: "绿色便携版弹出蓝色“Windows 已保护你的电脑”怎么办？",
+          faq1_a: "Win10/11 用户推荐直接从上方 <strong>Microsoft Store 微软应用商店</strong> 免费安装（微软官方签名，零弹窗）。若使用绿色便携压缩包，核对 SHA-256 一致后点「更多信息」→「仍要运行」即可，也可拔网线验证零联网。",
           faq2_q: "支持哪些文档格式？老 Win7 电脑需要注意什么？",
-          faq2_a: "支持 .docx、.doc、.wps（.doc/.wps 自动借助本机 Word/WPS 无损转换处理）。老 Win7 若首次启动提示缺少界面内核，仅需离线安装一次微软官方 Edge WebView2 Runtime v109 (x86)，详见包内说明文档。",
+          faq2_a: "支持 .docx、.doc、.wps 与上万页超大文档智能分章审查。v1.1.0 Win7 32 位全兼容版已内置零 CRT 外壳与微软原版 UCRT，即使老 Win7 未装 WebView2 也会自动平滑切换本地浏览器或纯 Win32 经典桌面，真正免补丁开箱即用。",
           suite_kicker: "GUARDSHELF SUITE",
           suite_title: "格盾工具架 GuardShelf · 纯离线零幻觉桌面效率套件",
           suite_lead: "统一坚持四大原则：100% 本地纯离线 · 确定性算法零 AI 幻觉 · 免装环境绿色便携 · 覆盖 Win7~Win11。",
-          st_live: "已发布 v1.0.0",
+          st_live: "已发布 v1.1.0",
           st_plan: "敬请期待",
           s1_t: "格审 FormatGuard",
           s1_d: "长篇报告、论文与规范文档的 6 维度格式体检、全栈公式审查与内嵌真实 Word/WPS 实时修订工作台。",
@@ -1344,13 +1377,14 @@
           toast_body: "FormatGuard is 100% free &amp; pure-offline. If it saves you formatting time, please drop a <strong>⭐ Star</strong> on GitHub to support future updates!",
           toast_cta: "⭐ Star on GitHub ↗",
           toast_later: "Maybe later",
-          hero_eyebrow: "GuardShelf Suite · Flagship #01 · v1.0.0 Official Release",
+          hero_eyebrow: "GuardShelf Suite · Flagship #01 · v1.1.0 Official Release",
           hero_title: "FormatGuard",
           hero_tagline: "100% Pure-Offline Word / WPS Format Auditor & Live Track-Changes Workbench",
-          hero_desc: "Powered by a deterministic local rule engine that edits <strong>.docx OOXML XML</strong> formatting nodes directly (or drives local Microsoft Word / WPS native Track Changes) — <strong>zero cloud uploads, zero AI hallucinations, zero unintended text changes</strong>. Portable across Windows 7 (32-bit) to Windows 11 (64-bit).",
-          cta_x64: "⬇ Download Win10 / Win11 64-bit (24.27 MB)",
-          cta_x86: "⬇ Win7 32-bit Universal (16.40 MB)",
-          link_video: "🎬 1080p Bilingual Walkthrough Video (8.4 MB)",
+          hero_desc: "Powered by a deterministic local rule engine that edits <strong>.docx OOXML XML</strong> formatting nodes directly (or drives local Microsoft Word / WPS native Track Changes) — <strong>zero cloud uploads, zero AI hallucinations, 10,000+ page Chapter Mode</strong>. Now live on Microsoft Store, plus zero-patch portable ZIPs from Win7 to Win11.",
+          cta_store: "🪟 Install Free on Microsoft Store",
+          cta_x64: "⬇ Win10 / 11 64-bit Portable (26.46 MB)",
+          cta_x86: "⬇ Win7 32-bit Universal (19.54 MB)",
+          link_video: "🎬 v1.1.0 24-Chapter 1080p Bilingual Detailed Tutorial",
           link_manual: "📖 Full English User Manual",
           link_sha: "🛡️ SHA-256 Verification",
           pill_1: "🔒 100% Offline Core · Zero Uploads",
@@ -1384,18 +1418,18 @@
           feat_kicker: "CAPABILITIES",
           feat_title: "Six Precision Engineering Pillars for Long Technical & Academic Documents",
           feat_lead: "Not just a passive checker — fix formatting live inside real Word / WPS while keeping original files 100% untouched.",
-          f1_t: "Live Embedded Word / WPS",
-          f1_d: "Embeds a real Microsoft Word or WPS window on the left with native Track Changes (~260ms per fix). Built-in Win32 Job Object guard safely saves and cleans up spawned Office processes on exit.",
-          f2_t: "Six-Dimension 0.5pt Precision",
-          f2_d: "Strict CJK/Latin font slot & 0.5pt size checks, L1–L5 headings, spacing & fake-indent cleanup, plus physical removal of excess blank lines in body paragraphs and table cells.",
-          f3_t: "Full-Stack Equation & Formula-Image Checks",
-          f3_d: "Supports Word/WPS OMML, MathType OLE (including MACROBUTTON auto-numbers), Word #(1), and legacy EQ fields — plus a 4-layer offline classifier distinguishing formula screenshots from real figures.",
-          f4_t: "Large Form-Container Penetration",
-          f4_d: "Automatically penetrates giant form-table cells (proposals, mid-term reviews, grant templates) to audit internal prose, headings, equations, and captions without breaking outer form borders.",
-          f5_t: "Flexible Multi-Version Deliverables",
-          f5_d: "Choose any combination of Highlighted Tracked Copy (strips unfixed markers, keeping emerald highlights + redlines + comment balloons only on approved fixes) and Spotless Clean Final.",
-          f6_t: "Multi-Source Templates & Bilingual UI",
-          f6_d: "Includes academic, technical, and official presets, or extract rules from any .docx/.dotx/.doc/.wps sample or pasted guidelines. Instant EN/CN language toggle and 4 clean Metro themes.",
+          f1_t: "4-Quadrant Parity · Live Embedded Word / WPS",
+          f1_d: "100% identical audit results across Standalone/Embedded & Chapter/Full-Doc modes, burnt-orange heading-jump boxes, live Word paper color filtering, 0ms snap-jump & Win32 Job zero-zombie cleanup.",
+          f2_t: "6-Partition Rule Card, 1–9 Headings & Bilingual Punctuation",
+          f2_d: "Expandable/deletable 1–9 heading levels with smart relative sub-chains, Word-faithful Font/Paragraph/Tab dialogs, 10 bilingual punctuation/whitespace checks, 8 independent ZH/EN caption gap slots & pinpoint single-spot repair.",
+          f3_t: "Full-Stack Equations, Subfigure Tables & Form Penetration",
+          f3_d: "Audits OMML, MathType OLE (with auto-numbering), Word #(1), EQ fields, and 4-layer offline formula screenshots; penetrates (a)(b)(c)(d) subfigure tables and large grant/proposal forms.",
+          f4_t: "1,000–10,000+ Page Hardware-Adaptive Chapter Mode",
+          f4_d: "1–2s streaming probe profiles RAM/CPU for lag-free chapter slicing, locked-field read-only Word mirror, Safe Text capsule editor (locking formulas/images/fields), and O(1) streaming batch fix.",
+          f5_t: "Finish Review Deliverables + Zero-Tampering Gate",
+          f5_d: "Strips all unfixed markers cleanly for Highlighted Tracked Copy and Spotless Clean Final, backed by a universal Zero-Tampering Integrity Gate verifying zero loss across media, formulas & tables.",
+          f6_t: "Microsoft Store + Zero-Patch Win7 SP1 3-Tier Rescue",
+          f6_d: "1-click signed install via Microsoft Store on Win10/11, plus a zero-CRT Win7 32-bit portable build with 3-tier UI fallback (WebView2 → Offline Browser → Native Win32 Classic Desktop), instant EN/ZH toggle & 4 themes.",
           shot_kicker: "REAL-MACHINE SCREENSHOTS",
           shot_title: "Unretouched Real-Machine Screenshots (Switch Automatically with Language)",
           shot_lead: "Captured directly on Windows using a 100% synthetic sample report. Click any screenshot to zoom full screen.",
@@ -1405,29 +1439,33 @@
           tab_detail: "Standalone · Redlines & Undo",
           tab_rulecard: "Lightweight Rule Card",
           tab_templates: "Template Import Menu",
-          dl_kicker: "FREE PORTABLE DOWNLOAD",
-          dl_title: "Download FormatGuard Free (v1.0.0 · Dual-Architecture Builds)",
-          dl_lead: "100% identical features across both builds. Portable, zero Python required, native C-compiled core engine — free for personal, academic, and office use.",
-          dl_x64_badge: "Recommended · Modern 64-bit",
+          dl_kicker: "FREE DOWNLOAD · MICROSOFT STORE &amp; PORTABLE",
+          dl_title: "Download FormatGuard Free (v1.1.0 · Microsoft Store &amp; Portable ZIPs)",
+          dl_lead: "100% identical features across all editions. Zero Python required, 19-module native C-compiled core engine — free for personal, academic, and office use.",
+          dl_store_badge: "Official Store · Microsoft-Signed",
+          dl_store_title: "Microsoft Store Edition",
+          dl_store_meta: "For Windows 10 (1809+) / Windows 11 64-bit · Zero SmartScreen Popups · Automatic Updates",
+          dl_store_btn: "🪟 Get it from Microsoft Store ↗",
+          dl_x64_badge: "Portable ZIP · Modern 64-bit",
           dl_x64_title: "Windows 10 / 11 (64-bit Native)",
-          dl_x64_meta: "For Windows 10 (1809+) / Windows 11 64-bit · Unzip & Run · 24.27 MB",
+          dl_x64_meta: "For Windows 10 (1809+) / Windows 11 64-bit · Unzip & Run · 26.46 MB",
           dl_x64_btn: "⬇ Download FormatGuard_Win10_Win11_x64.zip",
-          dl_x86_badge: "Legacy Universal · Win7–Win11",
+          dl_x86_badge: "Zero-Patch Universal · Win7–Win11",
           dl_x86_title: "Windows 7 32-bit Universal",
-          dl_x86_meta: "For Windows 7 SP1 (32/64-bit), Win8, Win10, Win11 · 16.40 MB",
+          dl_x86_meta: "Win7 SP1 (32/64-bit) to Win11 · 3-Tier UI Fallback · 19.54 MB",
           dl_x86_btn: "⬇ Download FormatGuard_Win7_32.zip",
           btn_copy: "Copy SHA-256",
           btn_copied: "Copied ✓",
           verify_lbl: "Verify Integrity in PowerShell:",
           verify_releases: "Browse All Releases & Demo Video ↗",
-          faq1_q: 'Why does Windows SmartScreen show "Windows protected your PC"?',
-          faq1_a: 'FormatGuard is distributed as independent freeware without a commercial EV code-signing certificate. After verifying the SHA-256 checksum above, click "More info" → "Run anyway" (you can unplug your network first to verify zero outbound traffic).',
+          faq1_q: 'Why does Windows SmartScreen appear on portable ZIP builds?',
+          faq1_a: 'Win10/11 users can install the Microsoft-signed version directly from the <strong>Microsoft Store</strong> above with zero popups. For portable ZIPs, verify the SHA-256 checksum and click "More info" → "Run anyway" (you can unplug your network first to verify zero outbound traffic).',
           faq2_q: "Which formats are supported? Any prerequisites for Windows 7?",
-          faq2_a: "Supports .docx, .doc, and .wps (.doc/.wps are losslessly converted via local Word/WPS). On older Windows 7 machines lacking WebView2, install Microsoft Edge WebView2 Runtime v109 (x86) offline once — see the included README.",
+          faq2_a: "Supports .docx, .doc, .wps, and 10,000+ page Chapter Mode. The v1.1.0 Win7 32-bit build bundles a zero-CRT launcher, official Microsoft Win7 UCRT, and a 3-tier UI fallback (WebView2 → Offline Browser → Pure Win32 Classic Desktop) requiring zero patches.",
           suite_kicker: "GUARDSHELF SUITE",
           suite_title: "GuardShelf · Pure-Offline, Zero-Hallucination Desktop Suite",
           suite_lead: "Every utility shares four core principles: 100% offline local execution, deterministic zero-hallucination engines, portable zero-setup delivery, and Windows 7–11 compatibility.",
-          st_live: "Available v1.0.0",
+          st_live: "Available v1.1.0",
           st_plan: "Coming Soon",
           s1_t: "FormatGuard",
           s1_d: "Six-dimension format auditing, full-stack equation inspection, and live embedded Word/WPS Track Changes for long reports and theses.",
@@ -1607,7 +1645,7 @@
         if (!starToast) return;
         starToast.classList.remove("open");
       }
-      ["btn-hero-x64", "btn-hero-x86", "btn-dl-x64", "btn-dl-x86"].forEach(function (id) {
+      ["btn-hero-store", "btn-hero-x64", "btn-hero-x86", "btn-dl-store", "btn-dl-x64", "btn-dl-x86"].forEach(function (id) {
         const el = document.getElementById(id);
         if (el) el.addEventListener("click", openStarToast);
       });
