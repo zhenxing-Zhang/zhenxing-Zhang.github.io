@@ -1,20 +1,20 @@
 {
   "app": "FormatGuard",
   "suite": "GuardShelf",
-  "latest_version": "1.1.1",
+  "latest_version": "1.2.0",
   "published_at": "2026-12-24",
   "website_url": "https://zhenxing-zhang.github.io/",
   "download_url": "https://zhenxing-zhang.github.io/#download",
   "store_url": "https://apps.microsoft.com/detail/9NTL1MQ8FVW0",
   "release_url": "https://github.com/zhenxing-Zhang/FormatGuard/releases/latest",
   "notes_zh": [
-    "格审 FormatGuard v1.1.1 发布：首次打开默认进入「基础体检（仅查标点与空格）」，字体、段落、页边距、表格与公式默认全不检查，彻底告别首次拖稿的样式误报",
-    "新增「空白规则卡（全部不检查）」预设、规则卡顶部「仅查标点空格 / 全部不检查」一键快捷切换，以及六大分区各自独立模块总开关，按需启停更精准",
-    "完整涵盖千页/上万页硬件自适应智能分章、安全改字保护胶囊、O(1) 流式零篡改门禁导出、四象限全功能拉齐以及 Win7 SP1 零补丁三层兜底全兼容"
+    "格审 FormatGuard v1.2.0 重大界面重构：全面升级为 Microsoft Office 经典蓝（#185ABD）原生桌面视觉体系，统一 38px 纯白单行顶栏、Word 风格水平标尺、26px 底部原生状态栏与纯离线矢量图标",
+    "全新双页式 Office Backstage 启动页：左侧清晰区分「导入待审文件」与「设置规范模板」（基础审查 / 现有模板 / 自定义设计），导入文件页内暂存不擅自跳页，未设置模板点击进入审查自动弹出友好确认引导",
+    "现有模板库全面支持原地修改、删除与一键恢复内置默认模板；新增非联动预览 Ctrl + 鼠标滚轮 / 状态栏滚轮丝滑缩放字号、多分辨率原生窗口/任务栏图标修复，以及全界面中英双语零残留精修"
   ],
   "notes_en": [
-    "FormatGuard v1.1.1: First launch now defaults cleanly to Basic Check (Punctuation & Spaces Only) with all subjective font/margin/spacing/table/formula rules unchecked by default — zero false style alarms on any document",
-    "Added Blank Rule Card (All Checks Off) preset, one-click Punct Only / Uncheck All Rule Card header buttons, and independent master toggle switches across all 6 Rule Card partitions",
-    "Includes full 1,000–10,000+ page hardware-adaptive Chapter Mode, Safe Text capsule editor, O(1) Zero-Tampering streaming export, 4-quadrant parity, and zero-patch Win7 SP1 3-tier rescue"
+    "FormatGuard v1.2.0 UI Overhaul: Redesigned into a clean Microsoft Office Classic Blue (#185ABD) native desktop visual system with a uniform 38px single-row command bar, Word-style horizontal ruler, 26px native status bar, and 100% inline offline SVG icons",
+    "New 2-Page Office Backstage Start Screen: Clear left-rail separation of Open Document and Format Rules (Basic Audit / Existing Templates / Custom Design), in-place document staging before auditing, and a gentle confirmation dialog when entering an audit without configuring a template",
+    "Full in-place editing, deletion, and one-click restore for all built-in and saved templates; added Ctrl + Mouse Wheel / status-bar wheel document font-size zoom, multi-resolution native window & taskbar icon fix, and 100% zero-CJK-leak English localization"
   ]
 }
