@@ -1,22 +1,20 @@
 {
   "app": "FormatGuard",
   "suite": "GuardShelf",
-  "latest_version": "1.1.0",
-  "published_at": "2026-12-18",
+  "latest_version": "1.1.1",
+  "published_at": "2026-12-24",
   "website_url": "https://zhenxing-zhang.github.io/",
   "download_url": "https://zhenxing-zhang.github.io/#download",
   "store_url": "https://apps.microsoft.com/detail/9NTL1MQ8FVW0",
   "release_url": "https://github.com/zhenxing-Zhang/FormatGuard/releases/latest",
   "notes_zh": [
-    "格审 FormatGuard v1.1.0 正式发布（微软应用商店 9NTL1MQ8FVW0 同步上线 · 19 模块原生 C 机器码加固）",
-    "千页/上万页超大文档智能分章模式：硬件自适应阈值、锁域只读镜像 + 安全改字保护胶囊、O(1) 低内存流式导出与零篡改结构校验",
-    "四象限全功能统一（非内嵌/内嵌 Word/WPS × 分章/整篇 100% 审查等价）：焦橙色标题越级独立告警框、局部精标单点修复、0ms 弹射定位、纸面按色过滤与顶部当前段实时字体读数",
-    "六分区悬浮规则卡（1~9 级可增删标题 + 混搭连号）、10 项中英双语标点与国标空格精检、8 档中英独立图题/表题空格、表格封装组合子图识别与 Win7 SP1 零补丁三层兜底全兼容"
+    "格审 FormatGuard v1.1.1 发布：首次打开默认进入「基础体检（仅查标点与空格）」，字体、段落、页边距、表格与公式默认全不检查，彻底告别首次拖稿的样式误报",
+    "新增「空白规则卡（全部不检查）」预设、规则卡顶部「仅查标点空格 / 全部不检查」一键快捷切换，以及六大分区各自独立模块总开关，按需启停更精准",
+    "完整涵盖千页/上万页硬件自适应智能分章、安全改字保护胶囊、O(1) 流式零篡改门禁导出、四象限全功能拉齐以及 Win7 SP1 零补丁三层兜底全兼容"
   ],
   "notes_en": [
-    "FormatGuard v1.1.0 Official Release (Live on Microsoft Store 9NTL1MQ8FVW0 · 19-module native C hardened builds)",
-    "1,000–10,000+ Page Mega-Document Chapter Mode: hardware-adaptive slicing, locked-field read-only Word mirror + Safe Text capsule editor, and O(1)-RAM streaming export with Zero-Tampering Integrity Gate",
-    "Full 4-Quadrant Feature Union (Standalone/Embedded Word/WPS x Chapter/Full-Doc 100% audit parity): burnt-orange heading-jump alert boxes, pinpoint single-spot repair, 0ms snap-jump, live Word paper color filtering & unified top font/layout readout",
-    "Compact 6-partition Rule Card (1–9 deletable heading levels + mixed sub-chain numbering), 10 bilingual punctuation/whitespace checks, 8 independent ZH/EN caption spacing slots, subfigure-table recognition, and zero-patch Win7 SP1 3-tier rescue"
+    "FormatGuard v1.1.1: First launch now defaults cleanly to Basic Check (Punctuation & Spaces Only) with all subjective font/margin/spacing/table/formula rules unchecked by default — zero false style alarms on any document",
+    "Added Blank Rule Card (All Checks Off) preset, one-click Punct Only / Uncheck All Rule Card header buttons, and independent master toggle switches across all 6 Rule Card partitions",
+    "Includes full 1,000–10,000+ page hardware-adaptive Chapter Mode, Safe Text capsule editor, O(1) Zero-Tampering streaming export, 4-quadrant parity, and zero-patch Win7 SP1 3-tier rescue"
   ]
 }
